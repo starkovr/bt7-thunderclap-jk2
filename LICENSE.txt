@@ -1,0 +1,18 @@
+BT-7 Thunderclap, map for Star Wars Jedi Knight II: Jedi Outcast
+Copyright (c) 2013-2026 Rastislav Starkov
+
+This work is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+In short, you may use, share and change it, as long as you:
+- credit Rastislav Starkov
+- link to the licence
+- say if you changed anything
+
+Example credit:
+"BT-7 Thunderclap" by Rastislav Starkov, CC BY 4.0
+
+If you have room, please also mention that it is based on concept art by Ryan Dening (BioWare).
+
+This licence covers only my own work. It does not cover Star Wars, the original Thunderclap design,
+the concept art by Ryan Dening, or anything from the games. Those belong to their owners.

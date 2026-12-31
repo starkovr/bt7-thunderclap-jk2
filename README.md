@@ -111,7 +111,7 @@ What changed after the first test:
 
 ## Video
 
-[Watch a short walk through the map](media/Thunderclap_walkthrough.mp4)
+[Watch a short walk](https://github.com/user-attachments/assets/e7702bc9-7eec-426e-8956-46e7888fe8f7)
 
 ---
 
